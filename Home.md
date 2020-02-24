@@ -5,6 +5,6 @@
 
 ### Tutoriels à suivre
 
-* Git : https://rogerdudler.github.io/git-guide/index.fr.html
 * JavaScript : https://odyssey.sdlm.be/ (partie 1)
 * PhaserJS : https://web-mmi.iutbeziers.fr/24hMMI/wordpress/index.php/2019/04/13/phaser-3-creer-son-premier-jeu-phaser-complet-en-partant-de-rien/
+* Git : https://rogerdudler.github.io/git-guide/index.fr.html
