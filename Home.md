@@ -23,3 +23,4 @@ Fichiers dans le projet qu'on ne devrait a priori pas avoir à toucher mais c'es
 * `package-lock.json` : Sauvegarde automatique de toute l'arborescence des dépendances JavaScript
 * `tsconfig.json` : Fichier de configuration de TypeScript.
 * `webpack.config.js` : Fichier de configuration Webpack, qui permet l'assemblage du fichier `dist/bundle.js` qui rassemble tout le code du jeu en un seul fichier.
+* `src/custom.d.ts` : Fichier de définitions TypeScript, permet d'avoir accès à tous les types et la documentation de Phaser depuis le code.
