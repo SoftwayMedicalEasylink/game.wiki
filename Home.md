@@ -16,7 +16,7 @@
 
 ### Pour info...
 
-Fichiers qu'on ne devrait a priori pas avoir à toucher mais c'est toujours utile de savoir ce qu'ils font là :
+Fichiers dans le projet qu'on ne devrait a priori pas avoir à toucher mais c'est toujours utile de savoir ce qu'ils font là :
 
 * `.gitignore` : Sert à lister les fichiers à ne pas sauvegarder dans Git
 * `package.json` : Sert à lister les dépendances JavaScript ainsi que les commandes "npm run ..." personnalisées qu'on veut pouvoir exécuter
