@@ -12,6 +12,7 @@
 
 ### Liens utiles
 
+* Discord : https://discord.gg/yDgJKP
 * Examples Phaser 3 : https://phaser.io/examples
 * Éditeur de sprites en ligne : https://www.piskelapp.com
 * Générateur de sons en ligne : https://jfxr.frozenfractal.com
