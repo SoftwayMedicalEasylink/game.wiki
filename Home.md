@@ -14,6 +14,7 @@
 
 * Discord : https://discord.gg/yDgJKP
 * Examples Phaser 3 : https://phaser.io/examples
+* Docs Phaser 3 : https://photonstorm.github.io/phaser3-docs/
 * Éditeur de sprites en ligne : https://www.piskelapp.com
 * Générateur de sons en ligne : https://jfxr.frozenfractal.com
 * Éditeur de musique en ligne : https://beepbox.co
